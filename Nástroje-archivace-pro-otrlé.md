@@ -3,20 +3,30 @@
 
 I přes předběžný vysoký zájem bych rád udržel charakter našeho setkání v pracovní rovině. Přednášet nechci, neumím to, proto prosím ještě jednou uvažte svou účast. Cílem workshopu je a bude si něco zkusit a nelámat nad digitálními archiváliemi pomyslnou hůl. Pod záložkou <>Code vlevo nahoře naleznete v týdnu konání konference vzorové objekty, se kterými budeme pracovat. K vlastnímu zkoušení, ale budete potřebovat vhodné nástroje. Všechny jsou dostupné zdarma a bez poplatků.
 
-Budu pracovat s:
+### Budu pracovat s:
 [7-zip](https://www.7-zip.org)
-[Notepad ++](https://notepad-plus-plus.org/downloads/v8.5.2/), který doporučuji doplnit plugin XMLTools\n
+
+[Notepad ++](https://notepad-plus-plus.org/downloads/v8.5.2/), který doporučuji doplnit plugin XMLTools
+
 [Prostředí JAVA](Java Downloads for All Operating Systems)
-[DBPTK UI](https://github.com/keeps/dbptk-ui)
-[DBPTK developer](https://github.com/keeps/dbptk-developer/releases/download/v2.10.4/dbptk-app-2.10.4.jar)
-[PostgreSQL databázové prostředí](https://www.postgresql.org/)
-[Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+[DBPTK UI](https://github.com/keeps/dbptk-ui) - nástroj pro práci s db archivy SIARD
+
+[DBPTK developer](https://github.com/keeps/dbptk-developer/releases/download/v2.10.4/dbptk-app-2.10.4.jar) - dtto
+
+[PostgreSQL databázové prostředí](https://www.postgresql.org/) - živé databázové prostředí
+
+[Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) - terminálový klient
+
 [PyCharm](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windows&code=PCC)
 
-
-Alternativy:
+### Alternativy:
 [MariaDB](https://mariadb.org/download/?t=mariadb&p=mariadb&r=11.1.0&os=windows&cpu=x86_64&pkg=msi&m=vpsFree)
+
 [SQL Server](https://www.microsoft.com/cs-cz/sql-server/sql-server-downloads)
+
 [Visual Studio Code](https://code.visualstudio.com/download)
+
 [Anaconda](https://anaconda.org/anaconda/python)
+
 Ubuntu subsystém/linux ssh + psql 
