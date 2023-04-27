@@ -6,7 +6,7 @@ I přes předběžný vysoký zájem bych rád udržel charakter našeho setkán
 ### Budu pracovat s:
 [7-zip](https://www.7-zip.org)
 
-[Notepad ++](https://notepad-plus-plus.org/downloads/v8.5.2/), který doporučuji doplnit plugin XMLTools
+[Notepad ++](https://notepad-plus-plus.org/downloads/v8.5.2/), který doporučuji doplnit o plugin XMLTools
 
 [Java prostředí](https://www.java.com/en/download/manual.jsp), nutné pro migrace SIARD
 
