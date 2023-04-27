@@ -29,4 +29,5 @@ I přes předběžný vysoký zájem bych rád udržel charakter našeho setkán
 
 [Anaconda](https://anaconda.org/anaconda/python)
 
-Ubuntu subsystém nebo plný Linux vč. ssh, psql-client
+### Linux
+Linux dle os. preferencí, variab. Ubuntu subsystém vč. ssh, psql-client.
