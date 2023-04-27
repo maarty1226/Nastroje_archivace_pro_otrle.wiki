@@ -29,4 +29,4 @@ I přes předběžný vysoký zájem bych rád udržel charakter našeho setkán
 
 [Anaconda](https://anaconda.org/anaconda/python)
 
-Ubuntu subsystém/linux ssh + psql 
+Ubuntu subsystém nebo plný Linux vč. ssh, psql-client
