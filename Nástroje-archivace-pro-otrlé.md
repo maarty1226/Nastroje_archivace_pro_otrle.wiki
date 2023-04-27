@@ -8,7 +8,7 @@ I přes předběžný vysoký zájem bych rád udržel charakter našeho setkán
 
 [Notepad ++](https://notepad-plus-plus.org/downloads/v8.5.2/), který doporučuji doplnit plugin XMLTools
 
-[Prostředí JAVA](Java Downloads for All Operating Systems)
+[Java prostředí](https://www.java.com/en/download/manual.jsp), nutné pro migrace SIARD
 
 [DBPTK UI](https://github.com/keeps/dbptk-ui) - nástroj pro práci s db archivy SIARD
 
@@ -18,7 +18,7 @@ I přes předběžný vysoký zájem bych rád udržel charakter našeho setkán
 
 [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) - terminálový klient
 
-[PyCharm](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windows&code=PCC)
+[PyCharm](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windows&code=PCC) - Python interpeter
 
 ### Alternativy:
 [MariaDB](https://mariadb.org/download/?t=mariadb&p=mariadb&r=11.1.0&os=windows&cpu=x86_64&pkg=msi&m=vpsFree)
