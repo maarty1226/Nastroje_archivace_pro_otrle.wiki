@@ -5,7 +5,7 @@ I přes předběžný vysoký zájem bych rád udržel charakter našeho setkán
 
 Budu pracovat s:
 [7-zip](https://www.7-zip.org)
-[Notepad ++](Downloads | Notepad++ (notepad-plus-plus.org)) - doporučuji doplnit plugin XMLTools
+[Notepad ++](https://notepad-plus-plus.org/downloads/v8.5.2/), který doporučuji doplnit plugin XMLTools\n
 [Prostředí JAVA](Java Downloads for All Operating Systems)
 [DBPTK UI](https://github.com/keeps/dbptk-ui)
 [DBPTK developer](https://github.com/keeps/dbptk-developer/releases/download/v2.10.4/dbptk-app-2.10.4.jar)
