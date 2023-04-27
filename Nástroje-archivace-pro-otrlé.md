@@ -10,7 +10,7 @@ I přes předběžný vysoký zájem bych rád udržel charakter našeho setkán
 
 [Java prostředí](https://www.java.com/en/download/manual.jsp), nutné pro migrace SIARD
 
-[DBPTK UI](https://github.com/keeps/dbptk-ui) - nástroj pro práci s db archivy SIARD
+[DBPTK UI](https://github.com/keeps/dbptk-ui/releases/tag/v2.7.1) - nástroj pro práci s db archivy SIARD
 
 [DBPTK developer](https://github.com/keeps/dbptk-developer/releases/download/v2.10.4/dbptk-app-2.10.4.jar) - dtto
 
