@@ -1,8 +1,9 @@
-Nástroje archivace pro otrlé
-Vážení zájemci o workshop,
+# Nástroje archivace pro otrlé
+## Vážení zájemci o workshop,
+
 I přes předběžný vysoký zájem bych rád udržel charakter našeho setkání dle 17. 5. (Pardubice) pokud možno v pracovní rovině. Workshop je určen všem zájemcům začátečníkům, a to včetně těch věčných. Přednášet nechci, neumím to, proto prosím ještě jednou uvažte svou účast. Cílem workshopu je a bude si něco zkusit a nelámat nad digitálními archiváliemi pomyslnou hůl. Pod záložkou <>Code vlevo nahoře naleznete v týdnu konání konference vzorové objekty, se kterými budeme pracovat. K vlastnímu zkoušení, ale budete potřebovat vhodné nástroje. Všechny jsou dostupné zdarma a bez poplatků.
 
-Budu pracovat s:
+### Budu pracovat s:
 [7-zip](https://www.7-zip.org/)
 
 [Notepad ++](https://notepad-plus-plus.org/downloads/v8.5.2/), který doporučuji doplnit plugin XMLTools
@@ -19,7 +20,7 @@ Budu pracovat s:
 
 [PyCharm](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windows&code=PCC) - Python interpeter
 
-Alternativy:
+### Alternativy:
 [MariaDB](https://mariadb.org/download/?t=mariadb&p=mariadb&r=11.1.0&os=windows&cpu=x86_64&pkg=msi&m=vpsFree)
 
 [SQL Server](https://www.microsoft.com/cs-cz/sql-server/sql-server-downloads)
@@ -28,5 +29,5 @@ Alternativy:
 
 [Anaconda](https://anaconda.org/anaconda/python)
 
-Linux
+### Linux
 Linux dle os. preferencí, variab. Ubuntu subsystém vč. ssh, psql-client. Opravdu si myslíte, že se zde dozvíte něco nového?
