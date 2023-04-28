@@ -3,6 +3,11 @@
 
 I přes předběžný vysoký zájem bych rád udržel charakter našeho setkání dne 17. 5. (Pardubice) pokud možno v pracovní rovině. Workshop je určen všem zájemcům začátečníkům, a to včetně těch věčných. Přednášet nechci, neumím to, proto prosím ještě jednou uvažte svou účast. Cílem workshopu je a bude si něco zkusit a nelámat nad digitálními archiváliemi pomyslnou hůl. Pod záložkou <>Code vlevo nahoře naleznete v týdnu konání konference vzorové objekty, se kterými budeme pracovat. K vlastnímu zkoušení, ale budete potřebovat vhodné nástroje. Všechny jsou dostupné zdarma a bez poplatků.
 
+**Omlouvám se za potíže s linky rozeslané hromadným způsobem. Pokud jste se dostali až sem, pak workshop určitě zvládnete.**
+
+Těším se na viděnou.
+M.R.
+
 ### Budu pracovat s:
 [7-zip](https://www.7-zip.org)
 
