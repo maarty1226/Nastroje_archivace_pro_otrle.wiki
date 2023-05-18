@@ -12,7 +12,7 @@
 
 [DBPTK developer](https://github.com/keeps/dbptk-developer/releases/download/v2.10.4/dbptk-app-2.10.4.jar) - dtto v příkazové řádce.
 
-[PostgreSQL databázové prostředí](https://www.postgresql.org/) - živé databázové prostředí (open source dle SQL standardu ISO
+[PostgreSQL](https://www.postgresql.org/) - živé databázové prostředí (open source dle SQL standardu ISO
 
 [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) - terminálový klient
 
